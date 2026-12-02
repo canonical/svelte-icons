@@ -18,6 +18,96 @@ When @canonical/ds-assets is changed, note the version used under the release he
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-02
+
+Icons sourced from `@canonical/ds-assets@0.48.0`.
+
+### Added
+
+- Icons:
+  - `BoldIcon`
+  - `BotIcon`
+  - `BranchMergeIcon`
+  - `BranchMergedIcon`
+  - `ChatbotIcon`
+  - `ChevronCollapseIcon`
+  - `ChevronDoubleDownIcon`
+  - `ChevronDoubleUpIcon`
+  - `ChevronExpandIcon`
+  - `ConfirmedIcon`
+  - `EditOffIcon`
+  - `EmojiSmileIcon`
+  - `ExclamationIcon`
+  - `ExitFullscreenIcon`
+  - `ExpandDownIcon`
+  - `ExpandRightIcon`
+  - `ExpandUpIcon`
+  - `FixCommittedIcon`
+  - `FlagIcon`
+  - `FolderClosedIcon`
+  - `GitCommitIcon`
+  - `GitCommitVerticalIcon`
+  - `HeadingIcon`
+  - `HistoryIcon`
+  - `ItalicIcon`
+  - `JumpToElementIcon`
+  - `MediaPauseFillIcon`
+  - `MediaPauseIcon`
+  - `MediaPlayFillIcon`
+  - `MediaPlayIcon`
+  - `MediaStopFillIcon`
+  - `MediaStopIcon`
+  - `NoCommentsIcon`
+  - `NumberedListIcon`
+  - `PaintBrushIcon`
+  - `QuoteIcon`
+  - `ReplyIcon`
+  - `SaveIcon`
+  - `ScrollToBottomIcon`
+  - `ScrollToTopIcon`
+  - `SidePanelIcon`
+  - `SkipCircleIcon`
+  - `SkipIcon`
+  - `SkipToBottomIcon`
+  - `SkipToEndIcon`
+  - `SkipToStartIcon`
+  - `SkipToTopIcon`
+  - `SortIcon`
+  - `StatusSmallIcon`
+  - `StorageBucketIcon`
+  - `StoragePoolIcon`
+  - `StorageVolumeIcon`
+  - `StreamStartFillIcon`
+  - `StreamStartIcon`
+  - `StreamStartPendingIcon`
+  - `StreamStopFillIcon`
+  - `StreamStopIcon`
+  - `TaskListIcon`
+  - `TerminalFillIcon`
+  - `TerminalIcon`
+  - `TextIcon`
+  - `ThreeDotsIcon`
+  - `TriagedIcon`
+  - `VulnerableFillIcon`
+  - `VulnerableIcon`
+
+### Changed
+
+- Icons:
+  - `ErrorFillIcon`
+  - `ErrorIcon`
+  - `SuccessIcon`
+
+### Removed
+
+- **BREAKING:** Icons:
+  - `PauseIcon` (use `MediaPauseIcon` instead)
+  - `PlayFillIcon` (use `StreamStartFillIcon` instead)
+  - `PlayIcon` (use `StreamStartIcon` instead)
+  - `PlayPendingIcon` (use `StreamStartPendingIcon` instead)
+  - `StopFillIcon` (use `StreamStopFillIcon` instead)
+  - `StopIcon` (use `StreamStopIcon` instead)
+
 ## [0.1.0] - 2026-10-23
 
 Icons sourced from `@canonical/ds-assets@0.44.1`.
@@ -242,6 +332,7 @@ Icons sourced from `@canonical/ds-assets@0.10.0-experimental.8`.
   - `XIcon`
   - `YoutubeIcon`
 
-[Unreleased]: https://github.com/canonical/svelte-icons/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/canonical/svelte-icons/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/canonical/svelte-icons/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/canonical/svelte-icons/compare/ad699f7...v0.1.0
 [0.0.9]: https://github.com/canonical/svelte-icons/commit/ad699f7
